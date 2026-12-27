@@ -1,35 +1,21 @@
 # LSD_OS Wallpapers — Credits & Licensing
 
-All wallpapers in this repository are distributed for LSD_OS under the **Creative Commons Attribution 4.0 International (CC BY 4.0)** license. See [LICENSE](./LICENSE) for the full license text.
+All wallpapers in this repository are curated for LSD_OS and sourced from [Unsplash](https://unsplash.com) under the [Unsplash License](https://unsplash.com/license). Repository metadata and packaging assets are distributed under **Creative Commons Attribution 4.0 International (CC BY 4.0)** — see [LICENSE](./LICENSE).
 
-> **Note for maintainers / contributors:** When adding or updating wallpapers, please record the original author and source URL in the table below to preserve proper CC-BY-4.0 attribution.
+> **Note for maintainers / contributors:** When adding or updating wallpapers, please record the resolution, license, and source URL in the catalog table below.
 
 ## Wallpaper Catalog
 
-| Category | File | Resolution | License | Attribution / Source |
-|---|---|---|---|---|
-| `animals` | `animals/deer-walking-across-grass-hillside-france.jpg` | 3240×2160 | CC-BY-4.0 | LSD_OS Wallpaper Collection *(original photographer attribution pending)* |
-| `animals` | `animals/fluffy-tabby-kitten-on-laptop.jpg` | 3000×2000 | CC-BY-4.0 | LSD_OS Wallpaper Collection *(original photographer attribution pending)* |
-| `animals` | `animals/jellyfish-in-the-water.jpg` | 3240×2160 | CC-BY-4.0 | LSD_OS Wallpaper Collection *(original photographer attribution pending)* |
-| `animals` | `animals/sheep-on-green-hillside-faroe-islands.jpg` | 3238×2160 | CC-BY-4.0 | LSD_OS Wallpaper Collection *(original photographer attribution pending)* |
-| `animals` | `animals/white-fox-sitting-on-snow-during-daytime.jpg` | 3240×2160 | CC-BY-4.0 | LSD_OS Wallpaper Collection *(original photographer attribution pending)* |
-| `nature` | `nature/coffee-plantation-landscape.jpg` | 3240×2160 | CC-BY-4.0 | LSD_OS Wallpaper Collection *(original photographer attribution pending)* |
-| `nature` | `nature/misty-forest-with-warm-sunlight.jpg` | 3125×2160 | CC-BY-4.0 | LSD_OS Wallpaper Collection *(original photographer attribution pending)* |
-| `nature` | `nature/mountain-range-at-sunset-pine-trees.jpg` | 3240×2160 | CC-BY-4.0 | LSD_OS Wallpaper Collection *(original photographer attribution pending)* |
-| `nature` | `nature/mountain-silhouette-sunset-rio-de-janeiro.jpg` | 3839×2160 | CC-BY-4.0 | LSD_OS Wallpaper Collection *(original photographer attribution pending)* |
-| `nature` | `nature/sand-dunes-in-desert-merzouga-morocco.jpg` | 3240×2160 | CC-BY-4.0 | LSD_OS Wallpaper Collection *(original photographer attribution pending)* |
-| `nature` | `nature/winding-river-and-forest-cambara-do-sul.jpg` | 2880×2160 | CC-BY-4.0 | LSD_OS Wallpaper Collection *(original photographer attribution pending)* |
-| `ocean` | `ocean/dark-blue-ocean-with-water-bubbles.jpg` | 2880×2160 | CC-BY-4.0 | LSD_OS Wallpaper Collection *(original photographer attribution pending)* |
-| `ocean` | `ocean/people-walking-on-the-beach.jpg` | 3258×2160 | CC-BY-4.0 | LSD_OS Wallpaper Collection *(original photographer attribution pending)* |
-| `ocean` | `ocean/sunset-sea-with-waves.jpg` | 3241×2160 | CC-BY-4.0 | LSD_OS Wallpaper Collection *(original photographer attribution pending)* |
-| `space` | `space/a-blood-moon-lunar-eclipse-in-the-night-sky.jpg` | 3145×2160 | CC-BY-4.0 | LSD_OS Wallpaper Collection *(original photographer attribution pending)* |
-| `space` | `space/blue-and-white-starry-night-sky.jpg` | 3252×2160 | CC-BY-4.0 | LSD_OS Wallpaper Collection *(original photographer attribution pending)* |
-| `space` | `space/cosmic-nebula-with-red-and-white-gases.jpg` | 2935×2160 | CC-BY-4.0 | LSD_OS Wallpaper Collection *(original photographer attribution pending)* |
-| `space` | `space/sunset-during-night-time.jpg` | 2880×2160 | CC-BY-4.0 | LSD_OS Wallpaper Collection *(original photographer attribution pending)* |
-| `urban` | `urban/small-village-nestled-at-the-base-of-misty-mountains.jpg` | 3249×2160 | CC-BY-4.0 | LSD_OS Wallpaper Collection *(original photographer attribution pending)* |
-| `urban` | `urban/stone-building-and-park-belo-horizonte.jpg` | 3726×2160 | CC-BY-4.0 | LSD_OS Wallpaper Collection *(original photographer attribution pending)* |
-| `urban` | `urban/white-concrete-buildings.jpg` | 3240×2160 | CC-BY-4.0 | LSD_OS Wallpaper Collection *(original photographer attribution pending)* |
-| `vehicles` | `vehicles/a-black-and-white-photo-of-a-car-parked-on-the-side-of-the-road.jpg` | 3840×2160 | CC-BY-4.0 | LSD_OS Wallpaper Collection *(original photographer attribution pending)* |
-| `vehicles` | `vehicles/a-plane-flying-through-a-cloudy-sky-at-sunset.jpg` | 3240×2160 | CC-BY-4.0 | LSD_OS Wallpaper Collection *(original photographer attribution pending)* |
-| `vehicles` | `vehicles/classic-sports-cars-driving-on-wet-road-at-sunset.jpg` | 1024×682 | CC-BY-4.0 | LSD_OS Wallpaper Collection *(original photographer attribution pending)* |
-| `vehicles` | `vehicles/green-volkswagen-beetle-parked-on-side-of-the-road-during-daytime.jpg` | 3240×2160 | CC-BY-4.0 | LSD_OS Wallpaper Collection *(original photographer attribution pending)* |
+| File | Resolution | License | Source |
+|---|---|---|---|
+| `blue-and-white-starry-night-sky.jpg` | 3252×2160 | Unsplash License | [Unsplash (`NpF9JLGYfeQ`)](https://unsplash.com/photos/NpF9JLGYfeQ) |
+| `car-driving-down-a-winding-mountain-road.jpg` | 3481×2160 | Unsplash License | [Unsplash (`iWh4UZsUDGQ`)](https://unsplash.com/photos/iWh4UZsUDGQ) |
+| `couple-of-deer-walking-across-grass-covered-hillside.jpg` | 3240×2160 | Unsplash License | [Unsplash (`o-cD7I3zPVU`)](https://unsplash.com/photos/o-cD7I3zPVU) |
+| `couple-of-sheep-standing-on-green-hillside.jpg` | 3238×2160 | Unsplash License | [Unsplash (`squqHJj0Pgw`)](https://unsplash.com/photos/squqHJj0Pgw) |
+| `desert-sand-under-orange-sky.jpg` | 3240×2160 | Unsplash License | [Unsplash (`O7hE0rajkvo`)](https://unsplash.com/photos/O7hE0rajkvo) |
+| `green-grass-field-and-mountain-during-daytime.jpg` | 3072×2048 | Unsplash License | [Unsplash (`c3nHNqrT30o`)](https://unsplash.com/photos/c3nHNqrT30o) |
+| `misty-forest-landscape-with-warm-sunlight.jpg` | 3125×2160 | Unsplash License | [Unsplash (`3pW91fGAKiE`)](https://unsplash.com/photos/3pW91fGAKiE) |
+| `mountain-lake-surrounded-by-snow-covered-mountains.jpg` | 3238×2160 | Unsplash License | [Unsplash (`XhnKf2tOCEU`)](https://unsplash.com/photos/XhnKf2tOCEU) |
+| `mountain-range-with-trees.jpg` | 3240×2160 | Unsplash License | [Unsplash (`oRVL-5_5swc`)](https://unsplash.com/photos/oRVL-5_5swc) |
+| `solar-eclipse-with-diamond-ring-effect.jpg` | 2564×1709 | Unsplash License | [Unsplash (`_ok8uVzL2gI`)](https://unsplash.com/photos/_ok8uVzL2gI) |
+| `white-fox-sitting-on-snow-during-daytime.jpg` | 3240×2160 | Unsplash License | [Unsplash (`xgTMSz6kegE`)](https://unsplash.com/photos/xgTMSz6kegE) |
